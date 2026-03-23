@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|solutionrelative:src\\timetracking.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TimeTracking.Application\\TimeTracking.Application.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.application\\dtos\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TimeTracking.Application\\TimeTracking.Application.csproj|solutionrelative:src\\timetracking.application\\dtos\\common.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|solutionrelative:src\\timetracking.api\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\services\\timeentryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\services\\timeentryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TimeTracking.Application\\TimeTracking.Application.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.application\\interfaces\\services\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TimeTracking.Application\\TimeTracking.Application.csproj|solutionrelative:src\\timetracking.application\\interfaces\\services\\iservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\infrastructureserviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TimeTracking.API\\TimeTracking.API.csproj|solutionrelative:src\\timetracking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|c:\\users\\ibadn\\onedrive\\\u0130\u015F masas\u0131\\timetracking\\src\\timetracking.infrastructure\\migrations\\20260310141050_akmsakdmas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TimeTracking.Infrastructure\\TimeTracking.Infrastructure.csproj|solutionrelative:src\\timetracking.infrastructure\\migrations\\20260310141050_akmsakdmas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Common.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Application\\DTOs\\Common.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Application\\DTOs\\Common.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Application\\DTOs\\Common.cs",
+              "RelativeToolTip": "src\\TimeTracking.Application\\DTOs\\Common.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:32:41.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.API\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "src\\TimeTracking.API\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwA0AAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:32:40.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\UserService.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:32:17.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TimeEntryService.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\TimeEntryService.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\Services\\TimeEntryService.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\TimeEntryService.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\Services\\TimeEntryService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA2wBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:32:12.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\ReportService.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:32:02.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\Services\\ProjectService.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Services\\ProjectService.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\Services\\ProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:19:24.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\TimeTracking.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\appsettings.json",
+              "RelativeToolTip": "src\\TimeTracking.API\\appsettings.json",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T13:57:27.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260310141050_akmsakdmas.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Migrations\\20260310141050_akmsakdmas.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\Migrations\\20260310141050_akmsakdmas.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\Migrations\\20260310141050_akmsakdmas.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\Migrations\\20260310141050_akmsakdmas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:10:50.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "InfrastructureServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "RelativeToolTip": "src\\TimeTracking.Infrastructure\\InfrastructureServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:03:44.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IServices.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Application\\Interfaces\\Services\\IServices.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.Application\\Interfaces\\Services\\IServices.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.Application\\Interfaces\\Services\\IServices.cs",
+              "RelativeToolTip": "src\\TimeTracking.Application\\Interfaces\\Services\\IServices.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvxwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T13:58:17.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TimeTracking.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ibadn\\OneDrive\\\u0130\u015F masas\u0131\\TimeTracking\\src\\TimeTracking.API\\Program.cs",
+              "RelativeToolTip": "src\\TimeTracking.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T14:11:08.092Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

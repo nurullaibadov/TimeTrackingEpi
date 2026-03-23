@@ -1,0 +1,9 @@
+using TimeTracking.Domain.Enums;
+using TaskStatus = TimeTracking.Domain.Enums.TaskStatus;
+
+namespace TimeTracking.Application.DTOs.Task;
+
+public class TaskDto { public Guid Id { get; set; } public string Title { get; set; } = ""; public string? Description { get; set; } public TaskStatus Status { get; set; } public TaskPriority Priority { get; set; } public DateTime? DueDate { get; set; } public decimal? EstimatedHours { get; set; } public decimal LoggedHours { get; set; } public Guid ProjectId { get; set; } public string ProjectName { get; set; } = ""; public Guid? AssignedToId { get; set; } public string? AssignedToName { get; set; } public Guid? ParentTaskId { get; set; } public int SubTaskCount { get; set; } public List<string> Tags { get; set; } = new(); public DateTime CreatedAt { get; set; } }
+public class CreateTaskDto { public string Title { get; set; } = ""; public string? Description { get; set; } public TaskPriority Priority { get; set; } = TaskPriority.Medium; public DateTime? DueDate { get; set; } public decimal? EstimatedHours { get; set; } public Guid ProjectId { get; set; } public Guid? AssignedToId { get; set; } public Guid? ParentTaskId { get; set; } public List<string>? Tags { get; set; } }
+public class UpdateTaskDto { public string Title { get; set; } = ""; public string? Description { get; set; } public TaskStatus Status { get; set; } public TaskPriority Priority { get; set; } public DateTime? DueDate { get; set; } public decimal? EstimatedHours { get; set; } public Guid? AssignedToId { get; set; } public List<string>? Tags { get; set; } }
+public class TaskFilterDto : PaginationDto { public string? Search { get; set; } public Guid? ProjectId { get; set; } public Guid? AssignedToId { get; set; } public TaskStatus? Status { get; set; } public TaskPriority? Priority { get; set; } public DateTime? DueDateFrom { get; set; } public DateTime? DueDateTo { get; set; } }
